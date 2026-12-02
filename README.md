@@ -1,520 +1,302 @@
-````markdown
-
-\# Travel Guide Application
-
-
-
-A multilingual Travel Guide Application built using React, Spring Boot, REST APIs, and MySQL. The application helps users explore tourist destinations, search and filter places, view detailed information, add reviews, manage favourites, and use the application in English, Hindi, and Marathi.
-
-
-
-\## Features
-
-
-
-\- Browse tourist places
-
-\- Search places by name or location
-
-\- Filter places by category
-
-\- View detailed information about tourist destinations
-
-\- Add and view reviews
-
-\- Automatically refresh reviews after submission
-
-\- Add and manage favourite places using localStorage
-
-\- User registration and login
-
-\- English, Hindi, and Marathi language support
-
-\- Responsive user interface
-
-\- RESTful backend APIs
-
-\- MySQL database integration
-
-\- Backend validation and exception handling
-
-\- Unit and controller testing
-
-
-
-\## Tech Stack
-
-
-
-\### Frontend
-
-\- React.js
-
-\- Vite
-
-\- JavaScript
-
-\- React Router
-
-\- Axios
-
-\- React Hooks
-
-\- i18next
-
-\- HTML
-
-\- CSS
-
-\- localStorage
-
-
-
-\### Backend
-
-\- Java 17
-
-\- Spring Boot
-
-\- Spring Web
-
-\- Spring Data JPA
-
-\- Hibernate
-
-\- Maven
-
-\- MySQL
-
-\- JUnit
-
-\- Mockito
-
-\- MockMvc
-
-
-
-\## System Architecture
-
-
-
-The application follows a frontend-backend architecture:
-
-
-
-React Frontend → REST APIs → Spring Boot Backend → MySQL Database
-
-
-
-The frontend communicates with the backend using Axios and REST APIs. The Spring Boot backend handles business logic, database operations, validation, and API requests.
-
-
-
-\## Application Flow
-
-
-
-1\. User opens the Travel Guide application.
-
-2\. Tourist places are loaded from the Spring Boot REST API.
-
-3\. Users can search, filter, and explore destinations.
-
-4\. Users can open a place to view its details.
-
-5\. Registered users can log in and submit reviews.
-
-6\. Users can save favourite places using localStorage.
-
-7\. The application supports English, Hindi, and Marathi.
-
-
-
-\## Frontend
-
-
+# 🌍 Multilingual Travel Guide Application
+
+A full-stack Multilingual Travel Guide Application built using **React, Spring Boot, REST APIs, and MySQL**. The application allows users to explore tourist destinations, search and filter places, view destination details, submit reviews, manage favourite places, and use the interface in **English, Hindi, and Marathi**.
+
+## ✨ Key Features
+
+- Browse tourist destinations.
+- Search places by name or location.
+- Filter destinations by category.
+- View detailed information about tourist places.
+- Register and log in using email and password.
+- Add and view reviews for destinations.
+- Automatically refresh reviews after submission.
+- Add and remove favourite places using localStorage.
+- Switch between English, Hindi, and Marathi.
+- Responsive user interface.
+- REST API integration with Spring Boot.
+- MySQL database integration.
+- Backend validation and exception handling.
+
+## 🛠️ Technology Stack
+
+### Frontend
+- React.js
+- Vite
+- JavaScript
+- React Router
+- Axios
+- React Hooks
+- i18next
+- HTML5 and CSS3
+- localStorage
+
+### Backend
+- Java 17
+- Spring Boot
+- Spring Web
+- Spring Data JPA
+- Hibernate
+- Maven
+- MySQL
+- JUnit
+- Mockito
+- MockMvc
+
+## 🏗️ System Architecture
+
+The application follows a frontend-backend architecture.
+
+**React Frontend → REST APIs → Spring Boot Backend → MySQL Database**
+
+- The React frontend provides the user interface.
+- Axios communicates with the backend through REST APIs.
+- The Spring Boot backend handles business logic, validation, and database operations.
+- MySQL stores application data.
+
+## 🔄 Application Flow
+
+1. Users open the Travel Guide application.
+2. Tourist places are retrieved from the backend REST API.
+3. Users can search, filter, and explore destinations.
+4. Users can view detailed information about a selected place.
+5. Registered users can log in and submit reviews.
+6. Users can manage their favourite places.
+7. The interface supports English, Hindi, and Marathi.
+
+## 📸 Application Screenshots
+
+### 1. Dashboard
+![Travel Guide Dashboard](frontend/public/images/screenshots/Dashboard.png)
+
+### 2. Dark Mode Dashboard
+![Dark Mode Dashboard](frontend/public/images/screenshots/Dark_Mode_Dashboard.png)
+
+### 3. Login
+![Login Page](frontend/public/images/screenshots/Login.png)
+
+### 4. Registration
+![Registration Page](frontend/public/images/screenshots/Register.png)
+
+### 5. Favourite Places
+![Favourite Places](frontend/public/images/screenshots/Favourite.png)
+
+### 6. Place Details
+![Place Details](frontend/public/images/screenshots/View_Details.png)
+
+### 7. Add to My Trip
+![Add to My Trip](frontend/public/images/screenshots/Add_to_MY_TRIP.png)
+
+## 💻 Frontend Overview
 
 The frontend is developed using React and Vite.
 
+Main components and functionality include:
 
+- Tourist place listing
+- Search and category filtering
+- Place details
+- User authentication pages
+- Reviews
+- Favourite places
+- Multilingual interface using i18next
+- API integration using Axios
+- Responsive UI
 
-Main frontend functionality includes:
+For frontend-specific information, refer to [`frontend/README.md`](frontend/README.md).
 
-
-
-\- Tourist place listing
-
-\- Search and category filtering
-
-\- Place details
-
-\- Reviews
-
-\- Authentication pages
-
-\- Favourites
-
-\- Multilingual interface
-
-\- API integration using Axios
-
-\- Responsive UI
-
-
-
-\## Backend
-
-
+## ⚙️ Backend Overview
 
 The backend is developed using Spring Boot and follows a layered architecture.
 
-
-
 Main backend components include:
 
+- Controllers
+- Services
+- Repositories
+- Entities and Models
+- DTOs
+- Validation
+- Exception handling
+- MySQL database integration
 
+For backend-specific information, refer to [`backend/README.md`](backend/README.md).
 
-\- Controllers
+## 🔗 REST API Endpoints
 
-\- Services
+### Places API
 
-\- Repositories
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/places` | Retrieve all places, with search and filtering support |
+| GET | `/api/places/{id}` | Retrieve details of a place |
+| POST | `/api/places` | Add a place |
 
-\- DTOs
+### Users API
 
-\- Entities/Models
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/users/register` | Register a user |
+| POST | `/api/users/login` | Authenticate a user |
+| GET | `/api/users/{id}` | Retrieve user details |
 
-\- Mappers
+### Reviews API
 
-\- Exception handling
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/reviews/place/{placeId}` | Retrieve reviews for a place |
+| POST | `/api/reviews` | Submit a review |
 
-\- Validation
+## 🗄️ Database
 
-\- Database integration
+The application uses **MySQL** with Spring Data JPA and Hibernate.
 
+The database manages information related to:
 
+- Users
+- Tourist places
+- Reviews
 
-\## REST API Endpoints
+## 🔐 Authentication
 
-
-
-\### Places
-
-
-
-```text
-
-GET    /api/places
-
-GET    /api/places/{id}
-
-POST   /api/places
-
-````
-
-
-
-\### Users
-
-
-
-```text
-
-POST   /api/users/register
-
-POST   /api/users/login
-
-GET    /api/users/{id}
-
-```
-
-
-
-\### Reviews
-
-
-
-```text
-
-GET    /api/reviews/place/{placeId}
-
-POST   /api/reviews
-
-```
-
-
-
-\## Database
-
-
-
-The application uses MySQL with Spring Data JPA and Hibernate.
-
-
-
-The database stores information related to:
-
-
-
-\* Users
-
-\* Tourist Places
-
-\* Reviews
-
-\* Client Logs
-
-
-
-\## Authentication
-
-
-
-The current application provides user registration and login using email and password.
-
-
+The application provides user registration and login using email and password.
 
 User session information is maintained on the frontend using localStorage.
 
+**Note:** The current implementation uses localStorage-based session handling. JWT-based authentication and stronger authorization can be considered future enhancements.
 
-
-JWT-based authentication and stronger authorization can be added as a future enhancement.
-
-
-
-\## Folder Structure
-
-
+## 📁 Repository Structure
 
 ```text
-
 travel-guide-application/
-
 │
-
 ├── frontend/
-
 │   ├── public/
-
+│   │   └── images/
+│   │       └── screenshots/
 │   ├── src/
-
 │   ├── package.json
-
-│   └── vite.config.js
-
+│   ├── vite.config.js
+│   └── README.md
 │
-
 ├── backend/
-
 │   ├── src/
-
+│   ├── .mvn/
 │   ├── pom.xml
-
-│   └── mvnw
-
+│   ├── mvnw
+│   ├── mvnw.cmd
+│   ├── Dockerfile
+│   └── README.md
 │
-
+├── Multilingual-Travel_Guide.pdf
 └── README.md
-
 ```
 
+## 🚀 Setup and Installation
 
+### Prerequisites
 
-\## Setup and Installation
+- Java 17 or compatible JDK
+- Node.js and npm
+- MySQL
+- Git
 
-
-
-\### Clone the Repository
-
-
+### 1. Clone the Repository
 
 ```bash
-
 git clone https://github.com/pratiksha-bawaskar/travel-guide-application.git
-
 cd travel-guide-application
-
 ```
 
+### 2. Backend Setup
 
-
-\### Frontend Setup
-
-
+Open a terminal:
 
 ```bash
-
-cd frontend
-
-npm install
-
-npm run dev
-
-```
-
-
-
-The frontend will start using the Vite development server.
-
-
-
-\### Backend Setup
-
-
-
-Open another terminal:
-
-
-
-```bash
-
 cd backend
-
-./mvnw spring-boot:run
-
 ```
 
+Configure your MySQL database and update the database credentials in:
 
+`src/main/resources/application.properties`
 
-On Windows:
+Example configuration:
 
+```properties
+spring.datasource.url=jdbc:mysql://localhost:3306/travel_db
+spring.datasource.username=root
+spring.datasource.password=your_password
 
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+```
+
+Run the backend on Windows:
 
 ```bash
-
 mvnw.cmd spring-boot:run
-
 ```
 
+Alternatively, use Maven:
 
-
-Make sure MySQL is running and the database configuration in:
-
-
-
-```text
-
-backend/src/main/resources/application.properties
-
+```bash
+mvn spring-boot:run
 ```
 
+### 3. Frontend Setup
 
+Open another terminal from the repository root:
 
-matches your local environment.
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
+The frontend will be available at:
 
+`http://localhost:5173/`
 
-\## Frontend and Backend Integration
+### 4. Frontend and Backend Integration
 
+Ensure the backend is running and the frontend API configuration points to the correct backend URL.
 
+## 🧪 Testing
 
-The React frontend communicates with the Spring Boot backend through REST APIs.
+The backend uses the following testing technologies, where implemented:
 
+- JUnit
+- Mockito
+- MockMvc
 
+Run backend tests from the backend directory:
 
-Axios is configured in the frontend to send requests to the backend API.
+```bash
+mvnw.cmd test
+```
 
+## 🌐 Deployment
 
+The frontend and backend can be deployed separately.
 
-Before running the complete application, make sure the backend is running and the frontend API configuration points to the correct backend URL.
+- **Frontend:** Netlify, Vercel, or other static hosting platforms.
+- **Backend:** Render, Railway, AWS, or other Java-compatible hosting platforms.
 
+Deployment requires the frontend API configuration to point to the deployed backend URL.
 
+## 🔮 Future Enhancements
 
-\## Testing
+- JWT-based authentication
+- Role-based authorization
+- Improved application security
+- Advanced search and recommendation features
+- Additional Indian and international languages
+- Swagger/OpenAPI documentation
+- Enhanced deployment and monitoring
 
+## 👩‍💻 Author
 
+**Pratiksha Bawaskar**
 
-The backend includes unit and controller-level tests using:
-
-
-
-\* JUnit
-
-\* Mockito
-
-\* MockMvc
-
-
-
-Tests cover important service and controller functionality.
-
-
-
-\## Screenshots
-
-
-
-Screenshots of the application can be added here to demonstrate:
-
-
-
-\* Home page
-
-\* Tourist places
-
-\* Place details
-
-\* Login and registration
-
-\* Reviews
-
-\* Favourites
-
-\* Multilingual interface
-
-
-
-\## Deployment
-
-
-
-The frontend and backend can be deployed separately because they are maintained as independent application layers inside the same repository.
-
-
-
-The frontend can be deployed using platforms such as Vercel, Netlify, or Render.
-
-
-
-The Spring Boot backend can be deployed using platforms such as Render, Railway, AWS, or other Java-compatible hosting services.
-
-
-
-\## Future Enhancements
-
-
-
-\* JWT-based authentication
-
-\* Role-based authorization
-
-\* Improved application security
-
-\* Advanced search and recommendation features
-
-\* Additional Indian and international languages
-
-\* Swagger/OpenAPI documentation
-
-\* Enhanced production deployment and monitoring
-
-
-
-\## Author
-
-
-
-\*\*Pratiksha Bawaskar\*\*
-
-
-
-GitHub: \[https://github.com/pratiksha-bawaskar](https://github.com/pratiksha-bawaskar)
-
-
-
-````
-
-
-
-
-
+- GitHub: [pratiksha-bawaskar](https://github.com/pratiksha-bawaskar)
+- Portfolio: [Visit Portfolio](https://pratikshab-portfolio.netlify.app/)
