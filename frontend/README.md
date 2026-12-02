@@ -1,63 +1,55 @@
-# 🌍 **Multilingual Travel Guide – Frontend (React + i18n + Axios)**
+# 🌍 Multilingual Travel Guide – Frontend
 
-The **Travel Guide Frontend** is a multilingual, responsive, user-friendly interface built using **React, Vite, React Router, i18next, and Axios**.
-It integrates with the Spring Boot backend to display tourist places, user login/register, and reviews.
+The frontend of the Multilingual Travel Guide Application is developed using **React and Vite**. It provides a responsive and multilingual user interface and communicates with the Spring Boot backend through REST APIs using Axios.
 
----
+## ✨ Features
 
-## 🚀 Features
-
-### 🗺 Tourist Places
-
-* View all places
-* Search by **name/location**
-* Filter by category (Scenic, Historical, Monument, Fort…)
-* View full details of a place
-* Responsive grid cards
+### 🗺️ Tourist Places
+- View available tourist destinations.
+- Search places by name or location.
+- Filter places by category.
+- View detailed information about destinations.
 
 ### ⭐ Reviews
-
-* Add review (after login)
-* View reviews per place
-* Auto-refresh after submission
+- Add reviews after login.
+- View reviews for individual destinations.
+- Refresh reviews after submission.
 
 ### ❤️ Favourites
+- Add and remove favourite destinations.
+- Maintain favourite places using localStorage.
 
-* Add/remove places from favourites
-* Stored in **localStorage**
-
-### 🌐 Full Multi-Language Support
-
-Implemented using **i18next**
-
-* English
-* Hindi
-* Marathi
+### 🌐 Multilingual Support
+Implemented using i18next:
+- English
+- Hindi
+- Marathi
 
 ### 👤 User Authentication
+- User registration
+- User login
+- Frontend session handling using localStorage
 
-* Registration
-* Login
-* LocalStorage-based user session
+### 🎨 User Interface
+- Responsive layout
+- Dark mode interface
 
----
+## 🛠️ Frontend Technology Stack
 
-## 🛠 Tech Stack
+| Category | Technology |
+|---|---|
+| UI Library | React.js |
+| Build Tool | Vite |
+| Language | JavaScript |
+| Routing | React Router |
+| API Integration | Axios |
+| State Management | React Hooks |
+| Internationalization | i18next |
+| Styling | CSS |
+| Browser Storage | localStorage |
 
-| Layer       | Technology   |
-| ----------- | ------------ |
-| Frontend    | React (Vite) |
-| Routing     | React Router |
-| API Calls   | Axios        |
-| State       | React Hooks  |
-| Translation | i18next      |
-| Styles      | CSS          |
-| Storage     | localStorage |
+## 📸 Frontend Screenshots
 
----
-
-## 📸 Screenshots
-```
 ### Dashboard
 ![Dashboard](public/images/screenshots/Dashboard.png)
 
@@ -67,116 +59,108 @@ Implemented using **i18next**
 ### Login
 ![Login](public/images/screenshots/Login.png)
 
-### Register
+### Registration
 ![Register](public/images/screenshots/Register.png)
 
 ### Favourite Places
 ![Favourite](public/images/screenshots/Favourite.png)
 
-### View Details
+### Place Details
 ![View Details](public/images/screenshots/View_Details.png)
 
 ### Add to My Trip
 ![Add to My Trip](public/images/screenshots/Add_to_MY_TRIP.png)
-```
-## 📦 Folder Structure
 
-```
-travel-guide-frontend/
-│── public/
-│── src/
+## 📁 Frontend Folder Structure
+
+```text
+frontend/
+│
+├── public/
+│   └── images/
+│       └── screenshots/
+│
+├── src/
 │   ├── components/
-│   │     ├── Hero.jsx
-│   │     ├── Places.jsx
-│   │     ├── PlaceDetails.jsx
-│   │     ├── Navbar.jsx
-│   │     └── Footer.jsx
 │   ├── pages/
-│   │     ├── Auth/Login.jsx
-│   │     ├── Auth/Register.jsx
-│   │     └── Favourites/Favourites.jsx
 │   ├── i18n/
-│   │     ├── index.js
-│   │     └── translations (en.json, hi.json, mr.json)
 │   ├── App.jsx
 │   ├── main.jsx
 │   └── App.css
-│── package.json
-│── vite.config.js
+│
+├── package.json
+├── vite.config.js
+└── README.md
 ```
-
----
 
 ## ⚙️ Setup Instructions
 
-### 1️⃣ Clone the repo
+### Prerequisites
+- Node.js
+- npm
+- Git
 
-```
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/pratiksha-bawaskar/travel-guide-application.git
 cd travel-guide-application/frontend
 ```
 
-### 2️⃣ Install dependencies
+### 2. Install Dependencies
 
-```
+```bash
 npm install
 ```
 
-### 3️⃣ Run the app
+### 3. Start the Development Server
 
-```
+```bash
 npm run dev
 ```
 
-- Frontend available at:
-👉 [http://localhost:5173/](http://localhost:5173/)
+The frontend will be available at:
 
-### 4️⃣ Configure Backend URL
+`http://localhost:5173/`
 
-In `Places.jsx`, `Login.jsx`, `Register.jsx`, `PlaceDetails.jsx`, `Reviews.jsx` etc.
+## 🔗 Backend Integration
 
+The frontend communicates with the Spring Boot backend using Axios.
+
+Ensure that the backend is running and that API requests point to the correct backend URL.
+
+Example API endpoint:
+
+```javascript
+axios.get("http://localhost:8080/api/places");
 ```
-axios.get("http://localhost:8080/api/places")
+
+Update the API base URL according to your local or deployed backend configuration.
+
+## 🏗️ Build
+
+To create a production build:
+
+```bash
+npm run build
 ```
 
----
+The production files will be generated in the `dist/` directory.
 
-## 🔗 Backend Repo Link
+## 🌐 Deployment
 
-👉(https://github.com/pratiksha-bawaskar/travel-guide-backend)
+The frontend can be deployed using platforms such as:
 
----
+- Netlify
+- Vercel
+- Other static hosting platforms
 
-## 📡 Deployment
-
-Frontend can be deployed on:
-
-* **Netlify**
-* **GitHub Pages**
-
-**For Netlify:**
-
-1. Run build
-
-   ```
-   npm run build
-   ```
-2. Upload `/dist` folder to Netlify
-3. Set build command:
-
-   ```
-   npm run build
-   ```
-4. Publish directory:
-
-   ```
-   dist
-   ```
-
----
+For production deployment, configure the backend API URL correctly.
 
 ## 👩‍💻 Author
 
 **Pratiksha Bawaskar**
--🌟 Full Stack Java Developer | 🌟 React + Spring Boot Projects |🌟 Passionate about clean UI and real-world apps
 
+[GitHub](https://github.com/pratiksha-bawaskar) | [Portfolio](https://pratikshab-portfolio.netlify.app/)
+
+For the complete project, visit the [Main Repository](https://github.com/pratiksha-bawaskar/travel-guide-application).
