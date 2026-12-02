@@ -57,19 +57,28 @@ Implemented using **i18next**
 ---
 
 ## 📸 Screenshots
-
-*(You can add images here)*
-
 ```
-/screenshots
-   home.png
-   place-details.png
-   favourites.png
-   login.png
+### Dashboard
+![Dashboard](public/images/screenshots/Dashboard.png)
+
+### Dark Mode Dashboard
+![Dark Mode Dashboard](public/images/screenshots/Dark_Mode_Dashboard.png)
+
+### Login
+![Login](public/images/screenshots/Login.png)
+
+### Register
+![Register](public/images/screenshots/Register.png)
+
+### Favourite Places
+![Favourite](public/images/screenshots/Favourite.png)
+
+### View Details
+![View Details](public/images/screenshots/View_Details.png)
+
+### Add to My Trip
+![Add to My Trip](public/images/screenshots/Add_to_MY_TRIP.png)
 ```
-
----
-
 ## 📦 Folder Structure
 
 ```
@@ -103,8 +112,8 @@ travel-guide-frontend/
 ### 1️⃣ Clone the repo
 
 ```
-git clone https://github.com/pratiksha-bawaskar/travel-guide-frontend.git
-cd travel-guide-frontend
+git clone https://github.com/pratiksha-bawaskar/travel-guide-application.git
+cd travel-guide-application/frontend
 ```
 
 ### 2️⃣ Install dependencies
